@@ -11,6 +11,8 @@
     "reserved_symbol": true,
     "doc_url": "https://latexref.xyz/Special-characters.html",
     "doc_source": "latexref.xyz",
+    "example_expression": "\\def\\sq#1{#1^2} \\sq{x}",
+    "example_source_url": "https://katex.org/docs/supported.html",
     "notes": "One of the ten LaTeX reserved characters. Outside macro definitions, use \\# to display a literal hash."
   },
   {
@@ -25,6 +27,8 @@
     "reserved_symbol": true,
     "doc_url": "https://latexref.xyz/Special-characters.html",
     "doc_source": "latexref.xyz",
+    "example_expression": "x^2 % example comment",
+    "example_source_url": "https://www.onemathematicalcat.org/MathJaxDocumentation/TeXSyntax.htm",
     "notes": "One of the ten LaTeX reserved characters. Use \\% to display a literal percent sign."
   },
   {
@@ -8023,7 +8027,7 @@
     "math_mode_only": false,
     "doc_url": "https://katex.org/docs/supported.html",
     "doc_source": "katex.org",
-    "example_expression": "\\def\\sq{x^2} \\sq",
+    "example_expression": "\\def\\sq#1{#1^2} \\sq{x}",
     "example_source_url": "https://katex.org/docs/supported.html",
     "notes": "In MathJax, \\def is local to the current math expression by default. Use \\gdef for a definition that persists across expressions. Supports up to nine parameters (#1 through #9)."
   },
